@@ -1,0 +1,18 @@
+NekBot projects
+###############
+The ``nekbot-admin.py`` command allows you to create a new bot project. A project is a set of applications usable through one or more bots (using different configurations). For create a new project::
+
+    $ nekbot-admin.py create chii
+
+This creates a project with the following structure::
+
+    chii/
+    chii/__init__.py
+    chii/settings/__init__.py
+    chii/settings/defaults.py
+    chii/settings/develop.py
+    chii/settings/production.py
+    bot.py
+    
+
+
