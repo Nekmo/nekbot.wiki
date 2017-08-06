@@ -1,0 +1,18 @@
+Apps
+####
+When you have created a project, you can create new apps using::
+
+    $ ./bot.py createapp <appname>
+
+For example::
+
+    $ ./bot.py createapp dice
+
+This creates a structure like the following in your project dir::
+
+    dice/
+    dice/__init__.py
+    dice/app.py
+    dice/commands.py
+    dice/models.py
+    dice/wizards.py
