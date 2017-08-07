@@ -13,6 +13,6 @@ This creates a structure like the following in your project dir::
     dice/
     dice/__init__.py
     dice/app.py
-    dice/commands.py
+    dice/handlers.py
     dice/models.py
     dice/wizards.py
